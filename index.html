@@ -1,51 +1,70 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hazem Albassam, Web Apps and Websites</title>
-<meta name="claude:search" content="A one-page portfolio for a full-stack developer. It lists services, two projects and an hourly rate, with how to get in touch.">
+<meta name="description" content="Full-stack developer building websites and web apps for small businesses and organizations.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f7f8f6;--card:#fff;--ink:#17211f;--mute:#55635f;--accent:#0f6b5c;--line:#dde3e0}
-@media (prefers-color-scheme:dark){:root{--bg:#101514;--card:#18201e;--ink:#eef2f0;--mute:#a7b5b1;--accent:#6fd0bc;--line:#2b3633}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,sans-serif}
-main{max-width:760px;margin:0 auto;padding:40px 20px}
-h1{font-size:clamp(30px,7vw,46px);line-height:1.15;margin:8px 0 12px}
-h2{font-size:22px;margin:40px 0 12px}
-h3{margin:0 0 6px;font-size:18px}
-p{margin:0 0 10px}
-.eyebrow{color:var(--accent);font-weight:700}
-.mute{color:var(--mute)}
-.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
-.cta{margin-top:40px;border-top:4px solid var(--accent)}
-</style>
-</head>
-<body>
-<main>
-<header>
-<p class="eyebrow">Hazem Albassam · Full-stack developer</p>
-<h1>Websites and web apps for small businesses and organizations</h1>
-<p class="mute">I build with React, Node.js and Python. We start with a small first version that does the job, then add to it.</p>
-</header>
-<h2>What I can build for you</h2>
-<div class="grid">
-<div class="card"><h3>Business websites</h3><p>Services, pricing, photos and an estimate request form, readable on phones.</p></div>
-<div class="card"><h3>Online booking</h3><p>Let customers request or choose a time from your site.</p></div>
-<div class="card"><h3>Surveys and feedback</h3><p>Collect answers and see results in one place.</p></div>
-<div class="card"><h3>Tracking tools</h3><p>Follow progress, tasks or records for a team.</p></div>
-</div>
-<h2>Projects</h2>
-<div class="grid">
-<div class="card"><h3>Union grievance tracker</h3><p>A web app for a union local: case intake, email deadline reminders, role-based access, investigation records and a contract-based drafting assistant.</p></div>
-<div class="card"><h3>Pulse, a survey platform</h3><p>In development. Rating and matrix questions, response quotas, invite-only surveys, filtered analytics, and multi-user accounts with sharing roles.</p></div>
-<div class="card"><h3>Arabic learning software</h3><p>A working Windows prototype for children in grades 1 to 5, built with C# and .NET, with a 95-lesson curriculum design.</p></div>
-</div>
-<h2>Rate</h2>
-<p>$45 to $55 an hour. Payments can be split for small businesses.</p>
-<div class="card cta"><h3>Tell me what you need</h3><p>Send a Facebook message to <strong>Hazem Albassam</strong> with a few lines about your business and what you want the site or app to do.</p></div>
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:#f6f7fb;color:#172033;font:16px/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.2}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+.hero{background:radial-gradient(900px 500px at 85% -10%,#1d6f78 0,transparent 60%),radial-gradient(700px 500px at 0 110%,#3b2f77 0,transparent 60%),#0d1526;color:#fff;padding:22px 0 90px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:76px}
+.brand{font:700 18px Sora,sans-serif}
+nav a{color:#c9d3e6;text-decoration:none;margin-left:22px;font-size:15px}
+.kicker{display:inline-block;border:1px solid #ffffff33;border-radius:99px;padding:5px 14px;font-size:14px;color:#8fe3d4;margin-bottom:22px}
+h1{font-size:clamp(34px,6.4vw,60px);max-width:800px;letter-spacing:-.02em}
+h1 em{font-style:normal;background:linear-gradient(90deg,#6ee7d0,#8ab4ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:560px;color:#c9d3e6;font-size:18px;margin:22px 0 32px}
+.btn{display:inline-block;padding:13px 24px;border-radius:10px;font-weight:600;text-decoration:none;margin:0 10px 10px 0}
+.solid{background:#6ee7d0;color:#0d1526}.ghost{border:1px solid #ffffff55;color:#fff}
+.stack{margin-top:34px;display:flex;flex-wrap:wrap;gap:8px}
+.stack span{background:#ffffff14;border-radius:8px;padding:4px 12px;font-size:14px;color:#e3e9f5}
+section{padding:74px 0 0}h2{font-size:clamp(26px,4vw,34px);margin-bottom:8px}
+.sub{color:#5b667d;margin-bottom:32px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card,.project,.steps li{background:#fff;border:1px solid #e5e8f0;border-radius:16px;box-shadow:0 10px 30px -18px #17203355}
+.card{padding:24px;transition:transform .2s}.card:hover{transform:translateY(-4px)}
+.ico{display:grid;place-items:center;width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,#0f766e,#3b5bdb);margin-bottom:18px}
+.ico svg{width:24px;height:24px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:18px;margin-bottom:8px}.card p,.project p,.steps p{color:#5b667d}
+.projects{display:grid;gap:22px}
+.project{display:grid;grid-template-columns:320px 1fr;overflow:hidden}
+.body{padding:28px}.body h3{font-size:23px;margin:8px 0}
+.tag{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:#0f766e}
+.project ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.project li{font-size:13px;background:#eef1f8;border-radius:99px;padding:4px 12px}
+.art{min-height:210px;padding:34px;display:flex}
+.a{background:linear-gradient(135deg,#0f766e,#134e4a);flex-direction:column;justify-content:center;gap:16px}
+.a i{height:14px;border-radius:99px;background:#ffffffaa}
+.b{background:linear-gradient(135deg,#1d4ed8,#0891b2);align-items:flex-end;justify-content:center;gap:14px}
+.b i{width:30px;border-radius:8px 8px 0 0;background:#ffffffc4}
+.c{background:linear-gradient(135deg,#e8713c,#c89d5c);align-items:center;justify-content:center;gap:14px}
+.c b{display:grid;place-items:center;width:66px;height:74px;border-radius:14px;background:#fff8f0;color:#b4531f;font-size:34px}
+.steps{list-style:none;counter-reset:s;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.steps li{counter-increment:s;padding:24px}
+.steps li:before{content:"0" counter(s);font:700 30px Sora,sans-serif;color:#0f766e}
+.cta{margin-top:80px;background:linear-gradient(120deg,#0d1526,#1d4f66);color:#fff;border-radius:22px;padding:48px 30px;text-align:center}
+.cta p{color:#c9d3e6;max-width:540px;margin:12px auto 0}
+.rate{font:700 26px Sora,sans-serif;color:#6ee7d0;margin-top:24px}
+footer{text-align:center;color:#7a849a;font-size:14px;padding:34px 0}
+@media (max-width:760px){.project{grid-template-columns:1fr}nav div{display:none}nav{margin-bottom:48px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<header class="hero"><div class="wrap">
+<nav><span class="brand">Hazem Albassam</span><div><a href="#services">Services</a><a href="#work">Work</a><a href="#contact">Contact</a></div></nav>
+<span class="kicker">Full-stack developer</span>
+<h1>Websites and web apps that <em>do real work</em></h1>
+<p class="lead">For small businesses and organizations. We start with a focused first version, then grow it as your needs grow.</p>
+<a class="btn solid" href="#contact">Start a project</a><a class="btn ghost" href="#work">See my work</a>
+<div class="stack"><span>React</span><span>Node.js</span><span>Python</span><span>C# / .NET</span></div>
+</div></header>
+<main class="wrap">
+<section id="services"><h2>What I can build for you</h2><p class="sub">Practical tools, sized to your budget.</p><div class="grid"><article class="card"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></span><h3>Business websites</h3><p>Services, pricing, photos and an estimate request form, readable on phones.</p></article><article class="card"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18M9 15l2 2 4-4"/></svg></span><h3>Online booking</h3><p>Let customers request or choose a time from your site.</p></article><article class="card"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span><h3>Surveys and feedback</h3><p>Collect answers and see results in one place.</p></article><article class="card"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16M8 16v-4M13 16V8M18 16v-6"/></svg></span><h3>Tracking tools</h3><p>Follow progress, tasks or records for a team.</p></article></div></section>
+<section id="work"><h2>Selected work</h2><p class="sub">Projects I have built or am building.</p><div class="projects"><article class="project"><div class="art a"><i style="width:70%"></i><i style="width:45%"></i><i style="width:85%"></i><i style="width:55%"></i></div><div class="body"><span class="tag">Web application</span><h3>Union grievance tracker</h3><p>Case management for a union local, from first intake through investigation, with a drafting assistant grounded in the contract.</p><ul><li>Email deadline reminders</li><li>Role-based access</li><li>Investigation records</li><li>Contract-based drafting</li></ul></div></article><article class="project"><div class="art b"><i style="height:45%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:88%"></i><i style="height:64%"></i></div><div class="body"><span class="tag">In development</span><h3>Pulse survey platform</h3><p>A survey tool built from scratch, with multi-user accounts and sharing roles.</p><ul><li>Rating and matrix questions</li><li>Response quotas</li><li>Invite-only surveys</li><li>Filtered analytics</li></ul></div></article><article class="project"><div class="art c" lang="ar" dir="rtl"><b>أ</b><b>ب</b><b>ت</b></div><div class="body"><span class="tag">Windows prototype</span><h3>Arabic learning software</h3><p>A working prototype for children in grades 1 to 5, built with C# and .NET, with a 95-lesson curriculum design.</p><ul><li>C# and .NET</li><li>Grades 1 to 5</li><li>95-lesson design</li></ul></div></article></div></section>
+<section><h2>How we work</h2><p class="sub">Clear steps, no surprises.</p><ol class="steps"><li><h3>Talk</h3><p>You describe your business and what you need the site or app to do.</p></li><li><h3>Plan</h3><p>We agree on a short feature list for a small first version.</p></li><li><h3>Build</h3><p>I build it and you try it, on your phone as well as a computer.</p></li><li><h3>Grow</h3><p>We add features when you are ready for them.</p></li></ol></section>
+<div class="cta" id="contact"><h2>Tell me what you need</h2><p>Send a Facebook message to <strong>Hazem Albassam</strong> with a few lines about your business and what you want the site or app to do.</p><p class="rate">$45 to $55 an hour</p><p>Payments can be split for small businesses.</p></div>
 </main>
-</body>
-</html>
+<footer>© 2026 Hazem Albassam</footer>
+</body></html>
